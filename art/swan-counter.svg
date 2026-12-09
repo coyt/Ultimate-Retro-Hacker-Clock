@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="208" viewBox="0 0 768 208">
+  <title>Jackal-headed Anubis and the five Swan counter signs</title>
+  <desc>Original monochrome drawings for the VFD. The Gardiner signs are S29, Z7, U29, G1 and Z6 in screen order. White is foreground ink for both positive and reversed tiles.</desc>
+  <rect width="768" height="208" fill="black"/>
+  <g fill="white" stroke-linejoin="round" stroke-linecap="round">
+    <g id="anubis">
+      <!-- Forked was sceptre in the forward hand. -->
+      <path d="M13 67 Q17 59 24 61 L31 66 L28 72 L24 69 L22 177 L18 187 L17 180 L13 187 L17 175 L20 70 L16 68 Z"/>
+      <path d="M17 64 L21 63" stroke="black" stroke-width="1.6"/>
+      <!-- Rear leg, extended heel and flat feet. -->
+      <path d="M69 128 Q79 124 85 131 Q83 143 86 153 L94 177 L97 184 Q99 189 95 191 L74 191 Q71 189 74 187 L86 183 L79 167 L73 156 L62 139Z"/>
+      <path d="M78 146 Q81 160 91 179 L92 183" fill="none" stroke="black" stroke-width="2.3"/>
+      <path d="M45 130 L62 134 Q60 146 51 155 L44 176 L41 186 Q39 191 35 191 L13 191 Q11 189 14 187 L28 182 L33 179 Q33 165 39 152 Q38 143 45 130Z"/>
+      <path d="M46 150 Q45 156 41 165 L36 183 M29 186 L37 186 M78 187 L85 187" fill="none" stroke="black" stroke-width="2"/>
+      <!-- Front arm, broad shoulders and tapering waist in side view. -->
+      <path d="M56 61 Q67 56 78 66 Q83 74 79 88 L76 104 L79 113 L54 116 L51 107 Q50 100 45 92 L42 79 Q42 70 49 66Z"/>
+      <path d="M46 72 Q43 70 39 79 L33 90 L23 85 L23 80 Q21 76 19 80 L17 86 Q16 90 20 92 L34 100 Q37 101 40 97 L51 82Z"/>
+      <path d="M27 87 L25 93 M29 88 L27 94 M44 79 Q46 77 47 77" fill="none" stroke="black" stroke-width="1.8"/>
+      <!-- Rear arm and ankh. -->
+      <path d="M72 68 Q80 65 84 73 Q88 83 88 93 L96 108 L100 112 Q101 119 96 119 L91 114 L83 104 Q78 97 77 88 L69 77Z" stroke="black" stroke-width="1.8"/>
+      <path d="M91 106 L95 102 M93 108 L97 104" stroke="black" stroke-width="1.5"/>
+      <path d="M97 132 C85 127 91 114 97 119 C103 115 108 129 97 132Z M97 132 L97 145 M89 135 L105 135" fill="none" stroke="white" stroke-width="3"/>
+      <!-- Pleated wrap, belt and central hanging sash. -->
+      <path d="M52 106 Q63 110 77 105 L88 132 Q70 138 43 134 L49 117Z" stroke="black" stroke-width="1.8"/>
+      <path d="M52 110 Q64 113 79 108 M52 117 L47 132 M56 116 L52 132 M60 116 L57 132 M71 115 L77 131 M75 114 L83 130" stroke="black" stroke-width="1.7" fill="none"/>
+      <path d="M62 114 L69 113 L74 139 L65 145 L60 139Z" stroke="black" stroke-width="2"/>
+      <path d="M63 119 L68 118 M64 123 L69 122 M64 127 L70 126 M65 131 L71 130 M65 135 L71 134" stroke="black" stroke-width="1.4"/>
+      <!-- Jackal head. Fine interior features remain lit on a dark face. -->
+      <path d="M31 44 Q39 42 45 37 L51 31 L54 11 Q55 7 57 6 L60 28 L68 8 Q70 4 72 4 Q72 19 70 32 Q77 38 79 48 L83 69 L74 66 L69 56 L66 64 L48 64 L53 48 Q44 51 36 51 L28 49 L27 46Z" stroke="white" stroke-width="2.8" fill="black"/>
+      <path d="M54 30 L56 17 L57 28 M64 30 L70 13 L67 30 M33 47 Q40 48 49 44 M69 37 Q73 46 74 55 M48 39 Q51 36 56 37 L53 40Z" fill="none" stroke="white" stroke-width="1.8"/>
+      <path d="M28 44 L34 44 L32 48 L28 47Z M46 39 L49 41 L46 42Z"/>
+      <!-- Beaded wesekh collar. -->
+      <path d="M47 62 Q58 68 68 57 L77 68 Q63 83 42 69 Z" fill="black" stroke="white" stroke-width="2.1"/>
+      <path d="M47 65 Q59 74 71 62 M46 69 Q60 79 74 65 M51 69 L50 72 M56 71 L55 75 M61 71 L61 75 M66 69 L67 73 M70 67 L72 69" fill="none" stroke="white" stroke-width="1.3"/>
+      <!-- Raised plinth. -->
+      <path d="M10 193 H103 V197 H10Z M14 199 H99 V201 H14Z"/>
+    </g>
+    <g id="s29-folded-cloth" transform="translate(128)">
+      <path d="M35 175 L42 51 C43 32 52 23 65 25 C80 26 87 39 85 55 L80 103 C79 112 80 121 86 126 L79 134 C68 126 66 114 69 99 L75 54 C76 43 72 36 65 36 C57 35 53 41 52 53 L48 176Z"/>
+      <path d="M44 167 L49 57 C50 46 53 38 59 34" fill="none" stroke="black" stroke-width="2"/>
+    </g>
+    <g id="z7-curl" transform="translate(256)">
+      <path d="M84 26 C61 24 43 37 39 56 C36 70 42 84 49 96 L74 140 C80 150 85 162 86 178 L73 178 C73 166 69 155 63 145 L40 105 C27 84 24 66 31 47 C38 28 58 16 80 18Z"/>
+      <path d="M80 18 C96 20 101 35 98 49 C96 62 86 70 76 68 C67 66 63 60 64 50 C65 41 72 37 78 39 L81 48 C74 45 71 50 73 56 C76 64 87 57 89 48 C91 38 87 30 80 26Z"/>
+    </g>
+    <g id="u29-fire-drill" transform="translate(384)">
+      <path d="M64 20 C70 36 77 65 78 91 C79 115 76 134 70 150 L76 153 L92 155 L94 172 L89 176 L36 176 L34 159 L37 155 L56 153 L59 149 C53 132 52 112 53 92 C54 62 57 39 64 20Z"/>
+      <path d="M64 41 C68 59 72 79 72 102 C72 121 70 138 65 147 C60 131 59 116 59 101 C59 80 61 56 64 41Z" fill="black"/>
+      <path d="M42 161 L86 161 L87 169 L43 169Z" fill="black"/>
+    </g>
+    <g id="g1-vulture" transform="translate(512)">
+      <path d="M12 50 Q18 42 27 42 Q32 34 40 34 Q51 35 54 46 L56 58 Q77 70 92 93 Q104 113 110 134 L118 159 Q118 162 114 160 L105 153 L112 165 Q114 169 109 168 Q94 165 84 151 L77 141 L71 139 L69 157 L66 164 L75 168 L76 171 L57 171 L51 169 L43 172 L38 170 L45 165 L49 144 L44 137 L43 155 L40 165 L46 168 L45 171 L30 169 L21 172 L17 170 L25 165 L33 162 L35 137 Q36 126 30 114 Q24 103 26 91 L29 66 Q31 59 27 54 Q23 51 16 55 L9 59 Q8 54 12 50Z"/>
+      <path d="M17 49 Q22 46 28 46 M34 44 Q36 40 42 42 L39 46 L35 46Z M32 51 Q38 53 45 49 M47 50 Q46 60 55 69" fill="none" stroke="black" stroke-width="2.3"/>
+      <path d="M52 70 Q61 68 75 82 Q88 94 101 120 Q89 111 73 103 Q60 95 55 84 Q52 76 52 70Z" fill="black"/>
+      <path d="M58 75 Q70 78 88 99 M59 81 Q64 88 77 93 M68 90 L78 97" stroke="white" stroke-width="1.8" fill="none"/>
+      <path d="M39 71 Q37 89 44 103 Q52 117 68 122 Q81 126 90 136 M49 103 Q57 116 73 121 M62 102 Q79 113 90 122 Q101 134 109 149 M64 110 Q84 120 97 137 M81 128 Q94 139 103 154 M38 134 L46 140 M52 139 L62 145 M47 162 L52 164 M62 161 L66 162" stroke="black" stroke-width="2.4" fill="none"/>
+    </g>
+    <g id="z6-stick" transform="translate(640)">
+      <!-- The prop sets this bent Gardiner stroke steeply on its wheel. -->
+      <path d="M31 173 L55 96 L63 66 Q66 55 76 47 L90 35 L95 43 L79 57 L72 65 L82 71 L78 79 L68 73 L61 98 L41 177Z"/>
+    </g>
+  </g>
+</svg>

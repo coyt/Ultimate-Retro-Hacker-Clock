@@ -1,0 +1,8 @@
+{
+  "name": "large-vfd-gallery-bridge",
+  "private": true,
+  "version": "2.0.0",
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

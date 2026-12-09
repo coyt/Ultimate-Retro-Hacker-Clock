@@ -1,0 +1,10 @@
+{
+  "nodes": [
+    {"label": "H tens (master)", "ip": "192.0.2.11"},
+    {"label": "H units", "ip": "192.0.2.12"},
+    {"label": "M tens", "ip": "192.0.2.13"},
+    {"label": "M units", "ip": "192.0.2.14"},
+    {"label": "S tens", "ip": "192.0.2.15"},
+    {"label": "S units", "ip": "192.0.2.16"}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "VFD: Build firmware",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["tools/pio_task.py", "run", "-e", "clock"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "VFD: Upload six panels over Wi-Fi",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["tools/pio_task.py", "run", "-e", "clock", "-t", "upload"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "VFD: Install one panel via USB",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["tools/pio_task.py", "run", "-e", "usb", "-t", "upload"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
